@@ -82,32 +82,6 @@ The application provides an easy-to-use graphical interface for investigators to
 
 ---
 
-# 📸 Screenshots
-
-## Login Screen
-
-![Login](screenshots/login.png)
-
----
-
-## Dashboard
-
-![Dashboard](screenshots/dashboard.png)
-
----
-
-## Analysis
-
-![Analysis](screenshots/analysis.png)
-
----
-
-## Generated Report
-
-![Report](screenshots/report.png)
-
----
-
 # 📂 Project Structure
 
 ```
